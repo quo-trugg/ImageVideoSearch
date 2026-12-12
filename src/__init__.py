@@ -1,0 +1,2 @@
+"""Local semantic image retrieval."""
+

@@ -1,0 +1,74 @@
+[
+  {
+    "query": "a golden retriever",
+    "seconds": 0.023,
+    "results": [
+      {
+        "title": "File:D\u00fclmen, Hausd\u00fclmen, Golden Retriever -- 2022 -- 5530.jpg",
+        "category": "golden retriever",
+        "path": "data/images/128486208.jpg",
+        "score": 0.3034
+      },
+      {
+        "title": "File:Callie the golden retriever puppy.jpg",
+        "category": "golden retriever",
+        "path": "data/images/7179352.jpg",
+        "score": 0.2965
+      },
+      {
+        "title": "File:A Golden Retriever-9 (Barras).JPG",
+        "category": "golden retriever",
+        "path": "data/images/19002220.jpg",
+        "score": 0.2915
+      }
+    ]
+  },
+  {
+    "query": "a waterfall",
+    "seconds": 0.014,
+    "results": [
+      {
+        "title": "File:Bergtocht van Gimillan (1805m.) naar Colle Tsa S\u00e8tse in Cogne Valley (Itali\u00eb). Waterval boven Gimillan gedeeltelijk in de mist 03.jpg",
+        "category": "waterfall",
+        "path": "data/images/43951353.jpg",
+        "score": 0.29
+      },
+      {
+        "title": "File:Cascade de A\u00efn Legradj \u00e0 Bordj Bou Arreredj.jpg",
+        "category": "waterfall",
+        "path": "data/images/33388751.jpg",
+        "score": 0.2882
+      },
+      {
+        "title": "File:Cataratas Victoria, Zambia-Zimbabue, 2018-07-27, DD 04.jpg",
+        "category": "waterfall",
+        "path": "data/images/73750624.jpg",
+        "score": 0.2745
+      }
+    ]
+  },
+  {
+    "query": "a bicycle",
+    "seconds": 0.0119,
+    "results": [
+      {
+        "title": "File:2018-06-19 (139) KTM Bicycle at Bahnhof Herzogenburg.jpg",
+        "category": "bicycle",
+        "path": "data/images/70078677.jpg",
+        "score": 0.3104
+      },
+      {
+        "title": "File:00 8327 Historisches Fahrrad.jpg",
+        "category": "bicycle",
+        "path": "data/images/63964332.jpg",
+        "score": 0.2912
+      },
+      {
+        "title": "File:2018-08-16 (707) Old bicycle in Pfunds, Tyrol, Austria.jpg",
+        "category": "bicycle",
+        "path": "data/images/72157093.jpg",
+        "score": 0.2829
+      }
+    ]
+  }
+]
