@@ -129,11 +129,11 @@ This is a proposed structure; implement only the modules needed to keep responsi
 
 ### 3. Build the interactive interface
 
-- [ ] Add query input, Search button, and result-count control.
-- [ ] Display a ranked gallery with enlarged previews.
-- [ ] Add example queries and loading feedback.
-- [ ] Handle blank queries, missing indexes, corrupt images, and oversized result counts.
-- [ ] Ensure repeated searches reuse the loaded model and index.
+- [x] Add query input, Search button, and result-count control.
+- [x] Implement a ranked gallery with enlarged previews (visual browser verification remains).
+- [x] Add example queries and loading feedback.
+- [x] Handle blank queries, missing indexes, corrupt images, and oversized result counts.
+- [x] Ensure repeated searches reuse the loaded model and index.
 
 **Done when:** a user can launch the application, submit queries, and browse results without changing source code.
 
@@ -233,4 +233,4 @@ Add later assistance with coding, debugging, evaluation, or writing as it occurs
 
 ## Immediate Next Step
 
-The starter collection and command-line retrieval prototype are implemented. See `docs/prototype-status.md` for checks performed. Next, build the Gradio gallery around the working retrieval core and expand the collection before formal evaluation.
+The starter collection, command-line retrieval prototype, and Gradio interface are implemented. See `docs/prototype-status.md` for checks performed and remaining visual verification. Next, check the gallery in a browser, expand the collection, and prepare formal relevance evaluation.

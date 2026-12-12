@@ -1,6 +1,6 @@
 # ImageVideoSearch
 
-Semantic image search for CS419. The current prototype searches a local collection using English text, pretrained CLIP embeddings, and cosine similarity. The interactive gallery is the next milestone.
+Semantic image search for CS419. Search a local image collection using English text, pretrained CLIP embeddings, and cosine similarity through an interactive Gradio gallery or the command line.
 
 ## Setup (PowerShell)
 
@@ -31,14 +31,26 @@ See [data/README.md](data/README.md) for collection scope and attribution detail
 
 The first run downloads `sentence-transformers/clip-ViT-B-32` into `.cache/`. Indexing validates images, skips byte-identical duplicates, encodes images in batches on the CPU, and saves normalized vectors and their ordered metadata in `artifacts/`. Rebuild after changing the collection. Each rebuild writes a new embedding array; old arrays can be removed once they are no longer referenced by `index_manifest.json`.
 
-## Search
+## Open the interactive gallery
+
+```powershell
+.\.venv\Scripts\python.exe app.py --offline
+```
+
+Open **http://127.0.0.1:7860** in your browser. Enter a description or choose an example, choose the number of results, and click **Search images** or press Enter. Click a result to enlarge it and view its author, license, and original source link below the gallery.
+
+The first search loads the model and index; later searches reuse them. Invalid queries clear the previous results and show guidance. The app binds to your local computer and does not create a public sharing link. Stop it with Ctrl+C in its terminal. If port 7860 is in use, add `--port 7861` and open that port instead.
+
+Omit `--offline` if the model has not been downloaded yet. Prepare the collection and build the index before searching. Restart the app after rebuilding the index so it loads the updated collection.
+
+## Command-line search
 
 ```powershell
 .\.venv\Scripts\python.exe -m src.search "a golden retriever" --top-k 5
 .\.venv\Scripts\python.exe -m src.search "a waterfall" --top-k 3
 ```
 
-Results are printed as JSON with local image paths, similarity scores, and source metadata. Scores measure similarity, not confidence probabilities. Open the returned image paths to inspect the results; an interactive gallery is planned.
+Results are printed as JSON with local image paths, similarity scores, and source metadata. Scores measure similarity, not confidence probabilities.
 
 After the model is cached, add `--offline` to indexing or search to require local model files. Use `--device cuda` only if a compatible GPU and PyTorch installation are available; CPU is the default.
 
@@ -49,7 +61,7 @@ After the model is cached, add `--offline` to indexing or search to require loca
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-Tests cover cosine ranking, stable ties, invalid vectors, missing indexes, and metadata alignment without downloading the model.
+Tests cover cosine ranking, stable ties, invalid vectors, missing indexes, metadata alignment, model reuse, missing result images, error recovery, and safe attribution rendering without downloading the model.
 
 ## Project documents
 
